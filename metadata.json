@@ -1,0 +1,6 @@
+{
+  "name": "Bolsius Create Connections",
+  "description": "Een interactief prototype van de Bolsius 'Create New Connections' app voor het verbinden en stimuleren van gezelligheid met kaarsen, agenda, muziek en scanfunctionaliteit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
